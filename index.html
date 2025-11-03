@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nuestros recuerdos</title>
+<style>
+  body, html {
+    margin:0;
+    padding:0;
+    font-family:'Montserrat', sans-serif;
+    height:100vh;
+    background:#ffd7e6;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+  }
+
+  .container {
+    width:90%;
+    max-width:400px;
+    height:90%;
+    display:flex;
+    flex-direction:column;
+    justify-content:space-between;
+  }
+
+  .button-card {
+    flex:1;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    background:#6b2233;
+    color:#fff;
+    font-size:24px;
+    font-weight:bold;
+    border-radius:20px;
+    cursor:pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+    margin-bottom:20px;
+    position:relative;
+  }
+  .button-card:last-child {
+    margin-bottom:0;
+  }
+  .button-card:hover {
+    transform: translateY(-5px);
+    box-shadow:0 8px 20px rgba(0,0,0,0.3);
+  }
+  .button-card img {
+    width:80px;
+    height:80px;
+    margin-bottom:15px;
+    object-fit:contain;
+  }
+
+  /* Colores diferentes para cada botón */
+  #textos {background:#6b2233;}
+  #galeria {background:#4b2a36;}
+  #regalos {background:#ff6f91;}
+</style>
+</head>
+<body>
+
+<div class="container">
+  <div id="textos" class="button-card">
+    <img src="libro.png" alt="Libro">
+    Textos / Poemas
+  </div>
+  <div id="galeria" class="button-card">
+    <img src="foto.png" alt="Foto">
+    Galería
+  </div>
+  <div id="regalos" class="button-card">
+    <img src="regalo.png" alt="Regalo">
+    Regalos
+  </div>
+</div>
+
+<script>
+  // Ejemplo de interacción
+  document.getElementById('textos').addEventListener('click', ()=>{
+    alert('Aquí irían los textos y poemas');
+  });
+  document.getElementById('galeria').addEventListener('click', ()=>{
+    alert('Aquí iría la galería de fotos');
+  });
+  document.getElementById('regalos').addEventListener('click', ()=>{
+    alert('Aquí irían los recuerdos o regalos');
+  });
+</script>
+
+</body>
+</html>
